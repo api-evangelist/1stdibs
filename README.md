@@ -90,7 +90,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [1Stdibs Domain Security](https://apis.io/security/1stdibs/1stdibs-domain-security/)
+- [1stdibs Domain Security](https://apis.io/security/1stdibs/1stdibs-domain-security/)
 
 ## Where to find this API
 
@@ -106,18 +106,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 12.8** — emerging · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 18.2** — emerging · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 2.6 |
-| Developer ergonomics | 4.8 |
-| Access clarity | 21.1 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 26.2 |
+| Access clarity | 29.8 |
 
-**Agent readiness 8.6** — agent-aware
+**Agent readiness 11.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -142,8 +142,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | three_quarters (partial credit) |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/1stdibs/](https://apis.io/providers/1stdibs/).
 
